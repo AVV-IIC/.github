@@ -30,14 +30,14 @@ The R&D Cell operates through 8 Student Focus Tracks, providing structured platf
 
 The 8 Focus Tracks:
 
-- STF1 <br/> 
-- STF2 <br/> 
-- STF3 <br/> 
-- STF4 <br/> 
-- STF5 <br/> 
-- STF6 <br/> 
-- STF7 <br/> 
-- STF8 <br/> 
+- [SFT - 01: HealthTech & Well-Being](https://github.com/AVV-IIC/SFT-HealthTech-Well-Being) <br/> 
+- [SFT - 02: Smart Agriculture & Food Security](https://github.com/AVV-IIC/SFT-Smart-Agriculture-Food-Security) <br/> 
+- [SFT - 03: Cyber Security & Digital Safety](https://github.com/AVV-IIC/SFT-Cyber-Security-Digital-Safety) <br/> 
+- [SFT - 04: Artificial Intelligence & Smart Systems](https://github.com/AVV-IIC/SFT-Artificial-Intelligence-Smart-Systems) <br/> 
+- [SFT - 05: Smart Cities & Sustainable Living](https://github.com/AVV-IIC/SFT-Smart-Cities-Sustainable-Living) <br/> 
+- [SFT - 06: Climate Action & Environmental Solutions](https://github.com/AVV-IIC/SFT-Climate-Action-Environmental-Solutions) <br/> 
+- [SFT - 07: Education, Skills & Digital Learning](https://github.com/AVV-IIC/SFT-Education-Skills-Digital-Learning) <br/> 
+- [SFT - 08: Social Innovation & Community Impact](https://github.com/AVV-IIC/SFT-Social-Innovation-Community-Impact) <br/> 
 
 #### What We Do
 
